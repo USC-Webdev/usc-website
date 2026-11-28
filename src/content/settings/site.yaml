@@ -24,7 +24,7 @@ feedChannels:
   - label: RidgeSix
     channelId: UCbeP-B06WtYsQ_OnDFd3lTw
     show: true
-feedVideosPerChannel: 1
+feedVideosPerChannel: 2
 creatorFeeds:
   - label: HangarWorks
     rssUrl: https://www.sc-hangarworks.org/blog/rss.xml
@@ -34,4 +34,4 @@ creatorFeeds:
     rssUrl: https://thecitizencompass.com/feed/
     category: USC News
     count: 2
-feedLength: 7
+feedLength: 9
