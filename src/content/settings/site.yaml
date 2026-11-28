@@ -24,7 +24,7 @@ feedChannels:
   - label: RidgeSix
     channelId: UCbeP-B06WtYsQ_OnDFd3lTw
     show: true
-feedVideosPerChannel: 1
+feedVideosPerChannel: 2
 creatorFeeds:
   - label: HangarWorks
     rssUrl: https://www.sc-hangarworks.org/blog/rss.xml
