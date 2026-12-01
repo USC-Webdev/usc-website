@@ -36,17 +36,10 @@ sections:
       be nothing without all of our citizens.
   - heading: General Structure
     body: >
-      The USC Leadership comprises multiple interlinking parts emulating a
-      governmental structure that ensures accountability to its citizens.
-      Fundamentally, it's organized into two groups: The Cabinet and the Senate.
-
-
-      #### Cabinet
-
+      **Cabinet**\
 
       The Cabinet is the primary executive organ for the organization. It may
-      also be referred to as the executive branch of our Government.
-
+      also be referred to as the executive branch of our Government.\
 
       It is comprised of 5 Ministers and 2 Consuls where Ministers are generally
       in charge of creating and encouraging in-game content/activities as
@@ -61,25 +54,51 @@ sections:
 
       - Minister of Engineering and Support (MES)
 
-      - The Prime Minister*
+      - The Prime Minister*\
+        \
+        \*(A special rotating minister is voted in periodically amongst our citizens to keep the leadership fresh with new energy and ideas.)\
+        \
+        **The Senate**
+
+      The Senate is the legislative branch of our government and is composed of
+      all our citizen members of the USC. Functionally the senate votes on
+      matters that affect our organization.
 
 
-      \*(A special rotating minister is voted in periodically amongst our
-      citizens to keep the leadership fresh with new energy and ideas.)
+      \
+
+      All our citizens have a voice and a say in how the org functions and what
+      objectives it should pursue.
 
 
-      The Chancellor and Prime Minister are primarily tasked with strategic
-      direction (what to do), while the Ministers are primarily tasked with
-      implementation (how to do it).
+      \
+
+      The Senate votes in and entrusts one Citizen to manage the voting process
+      and impartial treatment of the topics addressed their in, namely:
 
 
-      USC Membership is:
+      **\
+
+      The Chancellor**
 
 
-      - The Senate. A voting body that deliberates on some policies provides a
-      context for some Roleplay, as well as elects a Prime Minister to the
-      Cabinet, who has the responsibility to break ties in Cabinet votes when
-      the situation demands it, and they vote on the Chancellor.
+      \
+
+      The Chancellor holds the same authority as other consuls or Ministers but
+      does not vote unless to break a tie. Furthermore the Chancellor is
+      entrusted with ensuring that the government follows the constitution of
+      the USC.
+
+
+      \
+
+      **In short**
+
+
+      The Senate (facilitated by the Chancellor and Prime Minister) are
+      primarily tasked with strategic direction (what to do), while the Cabinet
+      (via the Ministers and consuls) are primarily tasked with implementation
+      and execution (how to do it).
 rolesHeading: Roles
 roles:
   - name: Consuls
