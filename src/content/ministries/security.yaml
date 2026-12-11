@@ -16,19 +16,15 @@ hero:
 overview: >
   The Ministry of Security Services (MSS) is responsible for the general
   security of USC interests and the combat preparedness of the Confederation.
-
-
   There can be no Prosperity if we cannot protect our values and way of life.
-  Thus, the protection of our citizens, assets, trade routes, civil protection,
-  and policing, as well as the setup of ad hoc militias and/or bounty-hunting
-  outfits, is all under the purview of this ministry. Whether it's ship combat
-  operations, on-foot CQB combat operations, lethal or non-lethal apprehension,
-  or other security needs, it’s in the MSS’s wheelhouse.
-
-
-  The Ministry's activities are currently administered by Its 3 departments: The
-  Office of Naval Planning, the USC Marine Corps, and the Law and Civil
-  Protectorate.
+  Thus, the protection of our citizens, assets, and trade routes, civil
+  protection and policing, as well as the setup of ad hoc militias and/or
+  bounty-hunting outfits, all fall under the purview of this ministry. Whether
+  it's ship combat operations, on-foot CQB combat operations, lethal or
+  non-lethal apprehension, or other security needs, it’s in the MSS’s
+  wheelhouse. The Ministry's activities are currently administered by its 3
+  departments: the Office of Naval Planning, the USC Marine Corps, and the Law
+  and Civil Protectorate.
 officesHeading: Departments
 offices:
   - name: Office of Naval Planning
