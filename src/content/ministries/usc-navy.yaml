@@ -35,17 +35,17 @@ officesHeading: Navy bodies
 offices:
   - name: The Navy Council
     body: >
-      The Navy council is composed of the Consul of War, the Navy Liaison
+      The Navy Council is composed of the Consul of War, the Navy Liaison
       Directors, and the Cabinet and Chancellor to observe and advise. The
       meticulous execution details of Navy operations are carefully planned and
-      discussed within this group to produce Cross Ministry Navy Task Orders for
+      discussed within this group to produce Cross-Ministry Navy Task Orders for
       execution.
   - name: N-COAT
     body: >
-      Navy Core Operations and Training (N-COAT) is: the Navy's Official
-      Training Academy. It focuses on raid progression training and proficiency
-      accreditation in the various skills required to perform as well as execute
-      Navy operations.
+      Navy Core Operations and Training (N-COAT) is the Navy's Official Training
+      Academy. It focuses on raid progression training and proficiency
+      accreditation in the various skills required to perform and execute Navy
+      operations.
 closing: ''
 gallery:
   - image: ../../assets/images/ministries/usc-navy/gallery/0/image.png
