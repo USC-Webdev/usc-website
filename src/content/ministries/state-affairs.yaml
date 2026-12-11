@@ -12,23 +12,17 @@ hero:
   credit: Kil-Roy
   creditStatus: Citizen
 overview: >
-  The Ministry of State Affairs (MSA) is an 'Out of Game Support and Content
-  Creation' entity responsible for the crucial activities required outside of
-  the game. Activities such as recruitment efforts, social media content
-  creation, and diplomatic relations.
-
-
-  MSA is also responsible for the real-life administration of our real-life Org
-  assets, safeguarding our real-life communication platforms data servers, and
-  executing organizational directives, i.e., supporting group gameplay content
-  creation, fundraising of real-life monies for real-world events such as
-  attendance to Citizencon and Bar Citizens as well as hosting in-game & out of
-  game events and contests.
-
-
-  The Ministry's activities are currently administered by its three departments:
-  the Office of Diplomatic Support, the Office of Immigration and Resettlement,
-  and the Confederation Media Network.
+  The Ministry of State Affairs (MSA) is an "Out-of-Game Support and Content
+  Creation" entity responsible for crucial activities required outside of the
+  game, such as recruitment efforts, social media content creation, and
+  diplomatic relations. MSA is also responsible for the real-life administration
+  of our org assets, safeguarding our communication platforms and data servers,
+  and executing organizational directives—such as supporting group gameplay
+  content creation, fundraising real-life monies for real-world events like
+  CitizenCon and Bar Citizens, and hosting both in-game and out-of-game events
+  and contests. The Ministry's activities are currently administered by its
+  three departments: the Office of Diplomatic Support, the Office of Immigration
+  and Resettlement, and the Confederation Media Network.
 officesHeading: Departments
 offices:
   - name: Office of Diplomatic Support
