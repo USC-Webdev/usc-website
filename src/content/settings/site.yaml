@@ -32,6 +32,5 @@ creatorFeeds:
     count: 1
   - label: The Citizen Compass
     rssUrl: https://thecitizencompass.com/feed/
-    category: USC News
     count: 2
 feedLength: 7
