@@ -1,44 +1,85 @@
 title: Media Network
-description: The Confederation Media Network (CMN) is the media broadcasting and social media team of the United Space Confederation.
+description: >-
+  The Confederation Media Network (CMN) is the media broadcasting and social
+  media team of the United Space Confederation.
 heroKicker: Confederation
 heroLines:
   - Media
   - Network
 hero:
   image: ../../assets/images/pages/media-network/hero/image.jpg
-  alt: ""
   credit: Hadwin
+  creditStatus: Citizen
 railLabel: CMN  |  USC
 railItems:
   - 0.1  Who we are
   - 0.2  What we make
   - 0.3  Why
-statement: |
-  The Confederation Media Network (CMN) is the media broadcasting and social media team for the United Space Confederation.
-statementAside: The CMN is responsible for producing and publishing org-specific literature such as newsletters, brochures, newscasts, and newsletter updates. They also produce content for our social media sites and aid recruitment, marketing, and communication efforts.
+statement: >
+  The Confederation Media Network (CMN) is the media broadcasting and social
+  media team for the United Space Confederation.
+statementAside: >
+  The CMN is responsible for producing and publishing org-specific literature
+  such as newsletters, brochures, newscasts, and newsletter updates. They also
+  produce content for our social media sites and aid recruitment, marketing, and
+  communication efforts.
 verseHeading: USC in the 'Verse
 verseCount: 10
 newsHeading: Notable News Updates
 videosHeading: Videos of the Month
-videosAside: "The CMN and our very own Farrister presents:"
+videosAside: 'The CMN and our very own Farrister presents:'
 poolHeading: USC Donation Pool
-poolAside: "Members donate to the org's success in three meaningful ways:"
-time: While we don't mandate your playtime, we can't be successful if you don't contribute any time to the org's objective for creating group gameplay content. We want to benefit from the valuable time you will contribute, hence our one-org policy and our concerted efforts to provide you the tools and platforms you'll need to maximize every moment you can afford to spend on the Star Citizen game.
-talent: Our talents can only be refined and mastered after spending quality time in the game. We understand our members have individual aspirations for what they want their in-game characters to become. So, the USC aims to organize these individual contributions to achieve collective goals. These goals will require a group effort, so your contribution to content mastery, i.e., commerce, diplomacy, engineering, etc., is valuable to us and appreciated.
-treasureInGame: Upon official launch, the USC will levy a standard tax on members with the intent of supporting our various efforts that may include purchasing org-owned assets and contributing towards the accomplishments of our collective goals, i.e., buying, upgrading, maintaining, and repairing capital ships such as the Javelin.
-treasureOutOfGame: |-
-  The USC graciously accepts real-life donations of money via the following two (2) methods:
+poolAside: 'Members donate to the org''s success in three meaningful ways:'
+time: >-
+  While we don't mandate your playtime, we can't be successful if you don't
+  contribute any time to the org's objective for creating group gameplay
+  content. We want to benefit from the valuable time you will contribute, hence
+  our one-org policy and our concerted efforts to provide you the tools and
+  platforms you'll need to maximize every moment you can afford to spend on the
+  Star Citizen game.
+talent: >-
+  Our talents can only be refined and mastered after spending quality time in
+  the game. We understand our members have individual aspirations for what they
+  want their in-game characters to become. So, the USC aims to organize these
+  individual contributions to achieve collective goals. These goals will require
+  a group effort, so your contribution to content mastery, i.e., commerce,
+  diplomacy, engineering, etc., is valuable to us and appreciated.
+treasureInGame: >-
+  Upon official launch, the USC will levy a standard tax on members with the
+  intent of supporting our various efforts that may include purchasing org-owned
+  assets and contributing towards the accomplishments of our collective goals,
+  i.e., buying, upgrading, maintaining, and repairing capital ships such as the
+  Javelin.
+treasureOutOfGame: >-
+  The USC graciously accepts real-life donations of money via the following two
+  (2) methods:
 
-  Patreon: We've set up a Patreon page to collect donations that will be used for general support.
 
-  Org Merch: Check out our new designs on the USC Swag Store. 20% of each purchase goes directly into the general support fund!
+  Patreon: We've set up a Patreon page to collect donations that will be used
+  for general support.
 
-  Out-of-game donations help us host real-life meetup events, maintain social media efforts, and in-game activity rewards such as game packages, ships, and flair items. Out-of-game donations don't have to be just money; other items, such as stickers, printed works, logo stencils, etc., all help.
+
+  Org Merch: Check out our new designs on the USC Swag Store. 20% of each
+  purchase goes directly into the general support fund!
+
+
+  Out-of-game donations help us host real-life meetup events, maintain social
+  media efforts, and in-game activity rewards such as game packages, ships, and
+  flair items. Out-of-game donations don't have to be just money; other items,
+  such as stickers, printed works, logo stencils, etc., all help.
 noticeStatement: We will never require anyone to make a payment to be a member of the USC.
-noticeBody: |
-  These donations are completely voluntary, and we will not disclose your donations. Contact [consulofpeace@unitedspaceconfederation.org](mailto:consulofpeace@unitedspaceconfederation.org) if anyone or any member ever approaches you about collecting a donation on our behalf; it isn't allowed or tolerated.
+noticeBody: >
+  These donations are completely voluntary, and we will not disclose your
+  donations. Contact
+  [consulofpeace@unitedspaceconfederation.org](mailto:consulofpeace@unitedspaceconfederation.org)
+  if anyone or any member ever approaches you about collecting a donation on our
+  behalf; it isn't allowed or tolerated.
 closingHeading: Thank you!
-closingText: |-
-  We want to take this opportunity to thank all of our members for the time, talent, and treasure they donate to the United Space Confederation.
+closingText: >-
+  We want to take this opportunity to thank all of our members for the time,
+  talent, and treasure they donate to the United Space Confederation.
 
-  Thanks to your donations, our organization is able to provide an enjoyable game community experience for our members and the Star Citizen community as a whole!
+
+  Thanks to your donations, our organization is able to provide an enjoyable
+  game community experience for our members and the Star Citizen community as a
+  whole!
