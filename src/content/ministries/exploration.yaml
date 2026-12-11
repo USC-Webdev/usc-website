@@ -44,18 +44,17 @@ offices:
       opportunities that our Confederation can exploit. Finding jump points,
       surveying mining locations, prospecting interesting colonization sites,
       searching new salvage claims, or documenting where rare and unique
-      harvestable can be seen is the bread and butter of this department.
-      Data-running is also implied here to disseminate the gathered
-      survey/prospecting information.
+      harvestables can be found is the bread and butter of this department.
+      Data-running is also included here to disseminate the gathered survey and
+      prospecting information.
   - name: Academy of Cosmic Research and Exploration
     body: >
       The Academy is in charge of extending the boundaries of our collective
-      knowledge. It looks over a vast open-ended scope that may include but is
-      not limited to: Organizing general scope exploration missions, pursuing
-      scientific research to uncover new fabrication processes, uncovering new
-      uses for Fauna or Flora, developing new farming or xeno-breeding methods,
-      Studying spatial phenomena/anomalies and documenting any practical
-      applications, etc.
+      knowledge. It oversees a vast, open-ended scope that includes organizing
+      general exploration missions, pursuing scientific research to uncover new
+      fabrication processes, discovering new uses for flora or fauna, developing
+      new farming or xeno-breeding methods, and studying spatial phenomena and
+      anomalies to document practical applications.
 closing: ''
 gallery:
   - image: ../../assets/images/ministries/exploration/gallery/0/image.webp
