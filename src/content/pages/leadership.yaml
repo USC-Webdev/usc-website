@@ -12,7 +12,7 @@ sections:
   - heading: Leadership Philosophy
     body: >
       The general leadership philosophy in the United Space Confederation is
-      that organizational leadership positions are not positions of privilege
+      that organizational leadership positions are not positions of privilege,
       but rather positions of duty. While there should be plenty to keep people
       busy playing the game solo, generating content for group play beyond the
       pre-scripted missions made by CIG takes people willing to put in the work
@@ -21,19 +21,19 @@ sections:
 
       Officer positions are not given out frivolously in the USC, and these
       positions are filled based on specific needs. Positions may be created
-      based on an anticipated need but held empty until that need actually
+      based on an anticipated need and held empty until that need actually
       materializes. Empty positions do not mean that no one qualified can be
-      found. Still, it is to avoid a needlessly top-heavy structure where
-      positions are filled without expecting activity.
+      found—they simply prevent a needlessly top-heavy structure where seats are
+      filled without active work.
 
 
       While some people are in elevated positions, they are there for the
-      benefit of USC and to promote a fun gameplay experience for all citizens.
-      While parts of our organization may emulate a military group, we are not
-      one and do not intend to behave as such outside of military encounters in
-      the game. We value all our citizens equally, regardless of officer
-      position. You are all a valuable part of our community, and the USC would
-      be nothing without all of our citizens.
+      benefit of the USC and to promote a fun gameplay experience for all
+      citizens. While parts of our organization may emulate a military group, we
+      are not one and do not intend to behave as such outside of military
+      encounters in the game. We value all our citizens equally, regardless of
+      officer position. You are all a valuable part of our community, and the
+      USC would be nothing without all of our citizens.
   - heading: General Structure
     body: >
       **Cabinet**\
@@ -163,20 +163,14 @@ roles:
   - name: Citizen Senate
     description: >
       The Citizen Senate is a complex organ in the governmental body of the
-      United Space Confederation.
-
-
-      Once someone is accepted into the USC as a citizen, they automatically
-      become part of the Citizen Senate. This branch of the USC hierarchy is
-      where all members have a voice in major decisions that affect the
-      organization.
-
-
-      Ensuring that these proceedings proceed in a structured way is the
-      Chancellor, who impartially prepares the topics at hand, manages the tally
-      of votes and records the results. The Chancellor also ensures that the
-      constitution is followed to the letter should conflict resolution be
-      needed.
+      United Space Confederation. Once someone is accepted into the USC as a
+      citizen, they automatically become part of the Citizen Senate. This branch
+      of the USC hierarchy is where all members have a voice in major decisions
+      that affect the organization. Ensuring that these proceedings run in a
+      structured way is the Chancellor, who impartially prepares the topics at
+      hand, manages the tally of votes, and records the results. The Chancellor
+      also ensures that the constitution is followed to the letter should
+      conflict resolution be needed.
 
 
       For those with an RP inclination, the Senate also plays an important RP
@@ -188,12 +182,12 @@ roles:
 
       Since the USC is envisioned as a full government-in-exile, our "Citizens"
       include thousands, perhaps millions, of simulated people who exist only in
-      the background simulations of the Star Citizen universe. All of our "real"
-      players, all of our human members, are by definition in a special and
+      the background simulations of the *Star Citizen* universe. All of our
+      "real" players—all of our human members—are by definition in a special and
       privileged class of "Citizens," and this is reflected in their automatic
       membership in the Senate and their ability to, in the RP channels or the
-      forums, escalate topics for debate and deliberation and potentially
-      becoming new policy.
+      forums, escalate topics for debate and deliberation and potentially turn
+      them into new policy.
 
 
       The Senate has three other important roles:
@@ -208,7 +202,8 @@ roles:
       then escalated to the Cabinet for execution.
 
       - The responsibility for the proper functioning of the Senate, its voting
-      process, and its operations is entrusted to an elected Citizen:
+      process, and its operations is entrusted to an elected Citizen: **the
+      Chancellor**.
 chart:
   - image: ../../assets/images/pages/chart/0/image.jpg
     caption: The USC organization chart.
