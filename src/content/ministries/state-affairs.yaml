@@ -28,11 +28,11 @@ offices:
   - name: Office of Diplomatic Support
     body: >
       This department is our organization's official diplomatic body. Its vetted
-      diplomats are veteran members of our community and are tasked with keeping
-      channels of communication open to key allies and stakeholders. Along with
-      ONI, it maintains a database of in-game organizations that are assessed
-      about our values and objectives to further mutual objectives or assess
-      metagaming threats.
+      diplomats are veteran members of our community tasked with keeping
+      channels of communication open to key allies and stakeholders. Alongside
+      ONI, it maintains a database of in-game organizations evaluated against
+      our values and objectives to advance mutual goals or assess meta-gaming
+      threats.
   - name: Office of Immigration and Resettlement
     body: >
       The official "Human Resources" Department of the USC is given the hard yet
@@ -45,8 +45,7 @@ offices:
     body: >
       The CMN is the out-of-game content creation team. They produce content for
       our various social media sites and platforms to aid in the recruitment and
-      promotion of the organization. Various digital content may be produced,
-      such as Video, Audio, or digital print media. They also may engage in
-      online or offline sanctioned PR activities.
+      promotion of the organization, including video, audio, and digital print
+      media. They may also engage in sanctioned online or offline PR activities.
 closing: ''
 gallery: []
