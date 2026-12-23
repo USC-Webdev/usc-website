@@ -966,35 +966,25 @@ sections:
       A brief word from the Ministry of Interstellar Commerce,
 
 
-      We’re still waiting on ORG tools, player bases / outposts for storing
-      supplies and setting up shops, better racing mechanics, and some actual
-      touring gameplay mechanics.
+      Not much going on in the Ministry of Interstellar Commerce, we’re still
+      waiting on a few things to be developed such as org social tools, touring
+      contracts, base building, in ship markets, racing contracts and much more
+      to really kick things off.
 
 
-      We did recently have some commodity runs by our amazing Citizens and
-      Residents… although it seems one of the runs wasn’t exactly… successful.
-      But that’s alright, we are all fighting a game that isn’t a released
-      product and quite often works against us.
+      I’m happy to report that with SC LIVE version 5.0 the Hull-C autoloading
+      mechanic seems to be working well, Hull C hauling is a nice chill laid
+      back way to make some aUEC while watching shows or doing something else on
+      another screen.
 
 
-      The USC Bank recently resumed operations after CIG eased restrictions on
-      exchanging aUEC. We still need both the sender and receiver to be online
-      at the same time, however, the anemic 1 million aUEC limitation seems to
-      have been eliminated, or at least raised to a point that doesn’t affect
-      our operations.
+      Our annual USC New Year’s Cruise is happening once again; this time it’s
+      being hosted by BGThompson. If you’re able to, join us for what is
+      expected to be a chill time away from the grind. But we all know how Star
+      Citizen sessions go down sometimes!
 
 
-      I would like extend a special thanks to BGThompson and
-      USC_Admiral_Sheppard for stepping up as ORG Bankers to help manage the
-      USC’s funds.
-
-
-      Nyx I will be here before you know it, and we are looking forward to
-      hosting some touring operations, perhaps even have some collaborative
-      events with MIE our resident explorers!
-
-
-      Until next time!
+      That is all for now! See you in the verse!
 
 
       Stiles out!
@@ -1018,7 +1008,10 @@ sections:
       - Oversee Touring and racing missions.
 
       - Manage Ship / Vehicle Replacement Program (SVRP)
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/27/gallery/0/image.png
+        creditStatus: Citizen
   - heading: MIC Directors
     body: >
       MIC WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE LOOKING FOR MEMBERS
