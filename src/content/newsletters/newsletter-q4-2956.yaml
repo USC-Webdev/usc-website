@@ -312,6 +312,16 @@ sections:
         alt: Gift Giving
         credit: Zoot Sims
         creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/6/image.png
+        alt: 'Hanging out on nyx I '
+        credit: Hadwin
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/7/image.png
+        alt: Vulture on a lake
+        credit: Isar85
+        creditStatus: Resident
   - heading: Featured Real Life Events
     body: >
       *Here Are Only A Few Of The Interesting Real Life Moments Our Members
