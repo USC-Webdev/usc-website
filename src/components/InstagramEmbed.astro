@@ -13,7 +13,7 @@ const { posts } = Astro.props;
         <instagram-post data-url={url}>
           <div class="instagram-content"></div>
 
-          <button type="button" class="instagram-load">
+          <button type="button" class="instagram-load" hidden>
             Load Instagram post
           </button>
 
@@ -79,9 +79,9 @@ const { posts } = Astro.props;
 
       if (!button || !container || !url) return;
 
-      button.addEventListener('click', async () => {
+       const load = async () => {
+        button.hidden = true;
         button.disabled = true;
-        button.textContent = 'Loading Instagram post...';
 
         const quote = document.createElement('blockquote');
 
@@ -99,12 +99,15 @@ const { posts } = Astro.props;
           if (!embeds) throw new Error('Instagram unavailable');
 
           embeds.process();
-          button.hidden = true;
         } catch {
+          button.hidden = false;
           button.disabled = false;
           button.textContent = 'Retry loading Instagram post';
         }
-      });
+      };
+
+      button.addEventListener('click', load);
+      void load();
     }
   }
 
