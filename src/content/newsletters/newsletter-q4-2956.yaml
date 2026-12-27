@@ -322,18 +322,6 @@ sections:
         alt: Vulture on a lake
         credit: Isar85
         creditStatus: Resident
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/8/image.jpg
-        alt: LordActon is Trapped in Narnia
-        caption: LordActon is Trapped in Narnia
-        credit: LordActon
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/9/image.jpg
-        alt: Leotamer´s Army still growing
-        caption: Leotamer´s Army still growing
-        credit: Leotamer
-        creditStatus: Citizen
   - heading: Featured Real Life Events
     body: >
       *Here Are Only A Few Of The Interesting Real Life Moments Our Members
@@ -374,6 +362,18 @@ sections:
         alt: AnderGW 3d Print will need a lot of cleanup..
         caption: AnderGW 3d Print will need a lot of cleanup..
         credit: AnderGW
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/6/image.jpg
+        alt: Leotamer´s Army still growing
+        caption: Leotamer´s Army still growing
+        credit: Leotamer
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/7/image.jpg
+        alt: LordActon is Trapped in Narnia
+        caption: LordActon is Trapped in Narnia
+        credit: LordActon
         creditStatus: Citizen
   - heading: Looking Forward
     body: >
