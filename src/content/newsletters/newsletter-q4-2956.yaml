@@ -431,16 +431,7 @@ sections:
 
       - Showcase our activity and achievements via various social and member
       sites.
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/9/gallery/0/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/9/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/9/gallery/2/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Group Gameplay Content
     body: >
       Special spotlight on some of our members that have created some phenomenal
