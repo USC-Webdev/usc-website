@@ -256,6 +256,11 @@ sections:
         alt: mining
         credit: BGThompson
         creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/2/image.jpg
+        alt: trading fleet
+        credit: Ilucide
+        creditStatus: Citizen
   - heading: The Citizen Compass
     body: >
       Remember to check out the latest news on USC Group Activities over at
@@ -438,8 +443,8 @@ sections:
   - heading: Group Gameplay Content
     body: >
       Special spotlight on some of our members that have created some phenomenal
-      group gameplay content for all of us to enjoy! Thank you, hours of fun and
-      gigabytes of video & images created.
+      group gameplay content for all of us to enjoy! Thank you for hours of fun
+      and gigabytes of video & images created.
 
 
       - To Kill a Titan - Now XenoThreat
