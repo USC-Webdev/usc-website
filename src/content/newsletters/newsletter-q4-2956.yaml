@@ -375,6 +375,12 @@ sections:
         caption: LordActon is Trapped in Narnia
         credit: LordActon
         creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/8/image.jpg
+        alt: LooneyTonnie Is feeling Watched
+        caption: LooneyTonnie Is feeling Watched
+        credit: LooneyTonnie
+        creditStatus: Citizen
   - heading: Looking Forward
     body: >
       *A Look At Upcoming Events, Missions And Operations For USC Members To
