@@ -271,14 +271,12 @@ sections:
         creditStatus: Citizen
   - heading: The Citizen Compass
     body: >
-      Remember to check out all of Etow's updates on USC Group Activities over
-      at [https://thecitizencompass.com/](https://thecitizencompass.com/) and
-      please add a comment or two! Thanks!!
-
-
-      PSA: All members are allowed and encouraged to create group gameplay
-      events. Reach out to any member of the admin team to learn more!
-    gallery: []
+      Remember to check out the latest new on USC Group Activities over at
+      [https://thecitizencompass.com/](https://thecitizencompass.com/)
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/4/gallery/0/image.png
+        creditStatus: Citizen
   - heading: Featured Screenshots
     body: >
       *Here Are Only A Few Of The Fantastic Screenshots Our Members Captured*
