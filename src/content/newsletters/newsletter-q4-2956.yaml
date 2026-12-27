@@ -326,20 +326,6 @@ sections:
     body: >
       *Here Are Only A Few Of The Interesting Real Life Moments Our Members
       Shared:*
-
-
-      **MaxWell checking in on the Navy Sleepy\_Holloway´s 100i**
-
-
-      Bar begging to be saved from this view Renfield looking directly into the
-      Solar eclipse!
-
-
-      Cpt. Neptune on Holiday ! Ear3nd1l Growing his mythical forces Doranahan
-      Applied, but Charlie joined
-
-
-      Dalamain´s Dog enjoy a quiet nap Indernet´s Cat paying the rent
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/0/image.jpg
@@ -352,6 +338,30 @@ sections:
         alt: Dekan´s Co-Pilot
         caption: Dekan´s Co-Pilot
         credit: Dekan
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/2/image.png
+        alt: Sir_Duck´s New Watch
+        caption: Sir_Duck´s New Watch
+        credit: Sir_Duck
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/3/image.jpg
+        alt: Pellus Mining Supervisor
+        caption: Pellus Mining Supervisor
+        credit: Pellus
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/4/image.jpg
+        alt: CptNeptune Spotting BGThompsons Freight Line
+        caption: CptNeptune Spotting BGThompsons Freight Line
+        credit: CptNeptune
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/5/image.png
+        alt: AnderGW 3d Print will need a lot of cleanup..
+        caption: AnderGW 3d Print will need a lot of cleanup..
+        credit: AnderGW
         creditStatus: Citizen
   - heading: Looking Forward
     body: >
