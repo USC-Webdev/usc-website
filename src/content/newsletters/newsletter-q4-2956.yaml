@@ -343,30 +343,9 @@ sections:
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/0/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/2/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/3/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/4/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/5/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/6/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/7/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/8/image.jpg
+        alt: Test test
+        caption: Test tes test
+        credit: Test
         creditStatus: Citizen
   - heading: Looking Forward
     body: >
