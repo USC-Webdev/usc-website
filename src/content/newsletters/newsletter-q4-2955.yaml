@@ -1509,26 +1509,16 @@ sections:
           ../../assets/images/newsletters/newsletter-q4-2955/sections/36/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Department of Touring and Sports
-    body: >
+    body: |
       Director (Role Open)
-
 
       Consider applying for this role today!
 
-
       Role Description:
 
-
-      - Oversees the creation of VIP and Economy class people transportation
-      missions.
-
-      - Organizes racing events/missions and manages the USC's official racing
-      teams.
-
-      - Tracks the participation in these missions
-
-      - Manages event planning with the assistance of other departments as
-      needed.
+      - Oversees the creation of passenger transport missions.
+      - Manages the USC racing teams both ground and air/spacecraft.
+      - Oversees the creation of ORG tournaments.
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2955/sections/37/gallery/0/image.jpg
@@ -1562,7 +1552,7 @@ sections:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2955/sections/38/gallery/0/image.jpg
         creditStatus: Citizen
-  - heading: Office Trade & Commodities
+  - heading: Office of Interstellar Commerce
     body: >
       Director (Role Open)
 
