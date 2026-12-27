@@ -1053,13 +1053,7 @@ sections:
 
       - Coordinate with MES for resale of inventory and/or raw resources on the
       open market.
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/0/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/1/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: A Word From The Minister Of Engineering
     body: >
       [Watch the
@@ -1316,9 +1310,6 @@ sections:
         creditStatus: Citizen
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/2/image.jpg
         creditStatus: Citizen
   - heading: A Word From The Minister Of State Affairs
     body: >
