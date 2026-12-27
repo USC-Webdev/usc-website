@@ -373,46 +373,6 @@ sections:
         caption: LooneyTonnie Is feeling Watched
         credit: LooneyTonnie
         creditStatus: Citizen
-  - heading: Looking Forward
-    body: >
-      *A Look At Upcoming Events, Missions And Operations For USC Members To
-      Enjoy!*
-
-
-      USC Meta Events:
-
-
-      Events and contests that will roll on an annual schedule of four quarters.
-
-
-      Each quarter is hosted by one of the Ministries as listed below. The
-      hosting Ministry will introduce a theme and post various activities for
-      members to participate in.
-
-
-      - Q1 2026- Interstellar Commerce Ministry - Operation TBD
-
-      - Q2 2026- Security Services Ministry - Operation Ironclad
-
-      - Q3 2026- Engineering and Support - Crafting: Taking Orders and
-      Delivering Finished Prints
-
-      - Q4 2026 - Intelligence and Exploration Ministry - TBD
-
-
-      Each quarter will have activities, events, and/or tasks that fall within
-      the theme and gameplay of Star Citizen. Some events may be in the form of
-      contests, in which members must participate in to earn ‘points’. For
-      contests, all citizens can participate to earn points by participating in
-      group gameplay activities. Points reset every quarter. Each activity may
-      have different ranges of points that can be earned. Refer to the 'Events'
-      channel on the USC Discord for more information.
-    gallery: []
-  - heading: Got Media?
-    kicker: Help Wanted
-    body: |
-      *Ways You Can Have Fun And Contribute Your Talents To The USC!*
-    gallery: []
   - heading: Looking for Editors
     kicker: CMN is looking for Editors to join the team !
     body: >
@@ -504,7 +464,7 @@ sections:
     body: ''
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/12/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/10/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Criminal Organizations threat assessment - Sept 2956
     body: >
@@ -553,7 +513,7 @@ sections:
       Thank you all for your participation in these proceedings.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/13/gallery/0/image.png
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/11/gallery/0/image.png
         alt: Sept results
         creditStatus: Citizen
   - heading: A question about the Citizen Compass - Oct 2956
@@ -603,7 +563,7 @@ sections:
       I thank you all for your participation as always.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/14/gallery/0/image.png
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/12/gallery/0/image.png
         alt: Oct Results
         creditStatus: Citizen
   - heading: >-
@@ -664,7 +624,7 @@ sections:
       constitution as it have passed the required threshold.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/15/gallery/0/image.png
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/13/gallery/0/image.png
         alt: Nov results
         creditStatus: Citizen
   - heading: Desk Of The Consul Of Defense
@@ -690,13 +650,13 @@ sections:
       passionate about, like Navy lore, and ship naming conventions.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/16/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/14/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/16/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/14/gallery/1/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/16/gallery/2/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/14/gallery/2/image.jpg
         creditStatus: Citizen
   - heading: Desk Of The Minister Of Security - MSS
     body: >
@@ -776,16 +736,16 @@ sections:
       ad astra in proelium
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/17/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/15/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/17/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/15/gallery/1/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/17/gallery/2/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/15/gallery/2/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/17/gallery/3/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/15/gallery/3/image.jpg
         creditStatus: Citizen
   - heading: MSS Directors
     body: >
@@ -793,7 +753,7 @@ sections:
       ACTION? SIGN UP TODAY?!
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/18/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/16/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Confederation Law Civil Protectorate (CLCP)
     body: >
@@ -819,7 +779,7 @@ sections:
       Citizen are fulfilled and if needed kept secure and safe.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/17/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Department Marine Corps
     body: >
@@ -843,7 +803,7 @@ sections:
       schedules or similar.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/20/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/18/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Fleet Planning
     body: >
@@ -867,10 +827,10 @@ sections:
       Response Unit" rosters and schedules or similar.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/21/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/21/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/1/image.jpg
         creditStatus: Citizen
   - heading: Desk Of The Minister Of Exploration
     body: >
@@ -908,7 +868,7 @@ sections:
       AND OBJECTIVES THEY ARE COOKING UP:
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/23/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/21/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Academy of Cosmic Research & Exploration
     body: >
@@ -932,7 +892,7 @@ sections:
       Intelligence.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/22/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Cosmic Survey
     body: |
@@ -947,7 +907,7 @@ sections:
       - Track participation in the mission types listed above.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/25/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/23/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Naval Intelligence
     body: >
@@ -963,13 +923,13 @@ sections:
       maintain the USC version of the CIA World Factbook.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/26/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/26/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/1/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/26/gallery/2/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/2/image.jpg
         creditStatus: Citizen
   - heading: A Word From The Minister Of Commerce
     body: >
@@ -1026,7 +986,7 @@ sections:
       - Manage Ship / Vehicle Replacement Program (SVRP)
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/27/gallery/0/image.png
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/25/gallery/0/image.png
         creditStatus: Citizen
   - heading: MIC Directors
     body: >
@@ -1034,7 +994,7 @@ sections:
       THAT ARE INTERESTED IN SIGNING UP!
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/28/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/26/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Department Travel & Hospitality
     body: >
@@ -1059,7 +1019,7 @@ sections:
       needed.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/27/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Treasury & Fleet Logistics
     body: >
@@ -1088,7 +1048,7 @@ sections:
       - Manage tax collection.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/30/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/28/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Trade & Commodities
     body: >
@@ -1110,10 +1070,10 @@ sections:
       open market.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/31/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/31/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/1/image.jpg
         creditStatus: Citizen
   - heading: A Word From The Minister Of Engineering
     body: >
@@ -1211,7 +1171,7 @@ sections:
       proper application.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/33/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/31/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Department of Industrial Engineering
     body: >
@@ -1304,7 +1264,7 @@ sections:
       improved vehicles, components & equipment.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/32/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office of Fleet Engineering
     body: >
@@ -1326,7 +1286,7 @@ sections:
       navy leadership.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/35/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/33/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office of Mining
     body: >
@@ -1364,13 +1324,13 @@ sections:
       **-Director Ogi**
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/36/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/36/gallery/1/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/1/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/36/gallery/2/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/34/gallery/2/image.jpg
         creditStatus: Citizen
   - heading: A Word From The Minister Of State Affairs
     body: >
@@ -1556,7 +1516,7 @@ sections:
       looking forward to what the next year has to offer to all of us.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/39/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/37/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Diplomatic Support
     body: >
@@ -1574,7 +1534,7 @@ sections:
       towards the Citizen Compass!
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/40/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/38/gallery/0/image.jpg
         creditStatus: Citizen
   - heading: Office Immigration & Resettlement
     body: >
@@ -1617,5 +1577,5 @@ sections:
       see you in the 'verse!
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/41/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/39/gallery/0/image.jpg
         creditStatus: Citizen
