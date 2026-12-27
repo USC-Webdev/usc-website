@@ -968,10 +968,7 @@ sections:
     body: >
       MIC WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE LOOKING FOR MEMBERS
       THAT ARE INTERESTED IN SIGNING UP!
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/26/gallery/0/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Department Travel & Hospitality
     body: >
       Director (Role Open)
@@ -1044,7 +1041,10 @@ sections:
 
       - Coordinate with MES for resale of inventory and/or raw resources on the
       open market.
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/29/gallery/0/image.jpg
+        creditStatus: Citizen
   - heading: A Word From The Minister Of Engineering
     body: >
       [Watch the
