@@ -343,9 +343,15 @@ sections:
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/0/image.jpg
-        alt: Test test
-        caption: Test tes test
-        credit: Test
+        alt: AnderGW Ghost
+        caption: AnderGW Seing a ghost at home !
+        credit: AnderGW
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/1/image.jpg
+        alt: Dekan´s Co-Pilot
+        caption: Dekan´s Co-Pilot
+        credit: Dekan
         creditStatus: Citizen
   - heading: Looking Forward
     body: >
