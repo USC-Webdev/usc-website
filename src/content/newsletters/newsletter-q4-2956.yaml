@@ -221,38 +221,40 @@ sections:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/2/gallery/16/image.jpg
         creditStatus: Citizen
-  - heading: USC Goes on Patrol
+  - heading: First USC Tour of Duty
     kicker: Featured Event
     body: >
-      *A Few In-Game & Out Of Game Events Our Members Created And Participated
-      In*
+      *Created by the Consul of Defence Mojomonkey the Tour of Duty ran in
+      September and October 2956 !* The idea is a six-week tour, with each week
+      themed around a type of operation. Each operation is tailored to help the
+      USC in one way or another, whether by generating money for the bank,
+      gathering resources, providing security, or beating back the foes of the
+      USC. All of these operations were of the highest tier, planned ahead of
+      time and following pre-approved protocols so they could be executed safely
+      and efficiently.
 
 
-      The newly commissioned Idris class frigate USCS-Maelstrom is heading up a
-      fleet for the first time into Nyx to help out the Peoples alliance fight
-      various gangs and incursions in the system. The Maelstrom will be packed
-      with missiles, ammunition and RMC to support a large wing of fighters. We
-      will fly out together from PSS Delta after a short briefing aboard the
-      Maelstrom, to fight whatever we encounter ! and hopefully make Nyx a
-      little safer at the end of the day.
+      Additionally, and perhaps more importantly, the Tour of Duty presented a
+      great learning opportunity for all participating USC citizens: a chance to
+      be part of a well-oiled machine and learn to fly, fight, and operate
+      together as one.\
+
+      \
+
+      First week was cargo Trading, second week around siege of Orison, third
+      week Rock Breaker operations, fourth week carrier operations, fifth week
+      Pyro mining expeditions and finally the sixth week around Tactical Strike
+      Groups!
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/0/image.jpg
+        alt: Cargo Trading
+        credit: Ilucide
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/2/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/3/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/4/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/5/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/3/gallery/1/image.png
+        alt: mining
+        credit: BGThompson
         creditStatus: Citizen
   - heading: The Citizen Compass
     body: >
