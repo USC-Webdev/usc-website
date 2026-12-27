@@ -289,19 +289,9 @@ sections:
       FOLDER](https://drive.google.com/drive/folders/1FX-bkZfCW1u-tjj661MyiECNOm3baMOU?usp=sharing)
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/0/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/2/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/3/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/4/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/0/image.png
+        alt: Image off Levski Grand Barter
+        credit: MaxwellStiles
         creditStatus: Citizen
   - heading: Featured Real Life Events
     body: >
