@@ -845,10 +845,7 @@ sections:
       MIE DIRECTORS WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE PLANNING TO
       DO WITHIN THEIR DEPARTMENTS! HERE ARE ONLY A FEW OF THE INTERESTING GOALS
       AND OBJECTIVES THEY ARE COOKING UP:
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/21/gallery/0/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Academy of Cosmic Research & Exploration
     body: >
       Director (Role Open)
@@ -884,7 +881,10 @@ sections:
       - Oversee and ensure the generation of Surveying Missions.
       - Oversee and ensure the generation of data running missions.
       - Track participation in the mission types listed above.
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/23/gallery/0/image.jpg
+        creditStatus: Citizen
   - heading: Office Naval Intelligence
     body: >
       Director Jichael Mackson
