@@ -316,8 +316,10 @@ sections:
         creditStatus: Resident
   - heading: Join our Instagram
     kicker: 'Stay Updated '
-    body: |
-      Join our Instagram and stay up to date!
+    body: >
+      [Join our
+      Instagram](https://www.instagram.com/theunitedspaceconfederation/) and
+      stay up to date!
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/6/gallery/0/image.png
