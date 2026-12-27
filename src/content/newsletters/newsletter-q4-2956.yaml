@@ -279,12 +279,8 @@ sections:
         creditStatus: Citizen
   - heading: Featured Screenshots
     body: >
-      *Here Are Only A Few Of The Fantastic Screenshots Our Members Captured*
-
-
-      YOU MAY FIND THE CATALOG OF USC MEMBER DISCORD SUBMISSIONS IN THE
-      [SCREENSHOTS
-      FOLDER](https://drive.google.com/drive/folders/1FX-bkZfCW1u-tjj661MyiECNOm3baMOU?usp=sharing)
+      *Here Are Only A Few Of The Fantastic Screenshots Our Members Captured
+      this last quarter !*
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/0/image.png
