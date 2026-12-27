@@ -35,6 +35,15 @@ function getInstagramPosts(html: string): string[] {
     ),
   ];
 }
+
+function removeStandaloneInstagramLinks(html: string): string {
+  return html.replace(
+    /<p>\s*<a\b[^>]*>\s*https:\/\/(?:www\.)?instagram\.com\/(?:p|reel)\/[A-Za-z0-9_-]+\/?(?:[?#][^<\s]*)?\s*<\/a>\s*<\/p>/gi,
+    (paragraph) => getInstagramPosts(paragraph).length > 0
+      ? ''
+      : paragraph
+  );
+}
 ---
 <BaseLayout title={n.title} description={n.summary || undefined}>
   <CoverHero
@@ -68,7 +77,7 @@ function getInstagramPosts(html: string): string[] {
             <h2 class="issue-heading" id={`${s.id}-h`}>
               <span class="issue-num">{s.num}</span> {s.heading}
             </h2>
-            {s.html && <Prose html={s.html} />}
+            {s.html && <Prose html={removeStandaloneInstagramLinks(s.html)} />}
             <Gallery
   items={s.gallery}
   large={['featured screenshots', 'featured real life events']
