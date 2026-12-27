@@ -53,4 +53,15 @@ const single = items.length === 1;
   .gallery.single {
     grid-template-columns: 1fr;
   }
+  .gallery.large :global(.media) {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.gallery.large :global(.media > img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
 </style>
