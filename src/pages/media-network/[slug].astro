@@ -58,8 +58,8 @@ const sections = n.sections.map((s, i) => ({ ...s, id: `section-${i + 1}`, num: 
             {s.html && <Prose html={s.html} />}
             <Gallery
   items={s.gallery}
-  large={entry.id === 'newsletter-q4-2956' &&
-    s.heading.trim().toLowerCase() === 'featured screenshots'}
+  large={['featured screenshots', 'featured real life events']
+    .includes(s.heading.trim().toLowerCase())}
 />
           </section>
         ))
