@@ -123,6 +123,8 @@ const { posts } = Astro.props;
       repeat(auto-fit, minmax(min(100%, 400px), 1fr));
     gap: 24px;
     align-items: start;
+    justify-items: center;
+    width: 100%;
   }
 
   instagram-post {
@@ -130,15 +132,49 @@ const { posts } = Astro.props;
     flex-direction: column;
     align-items: center;
     gap: 12px;
-    max-width: 540px;
     width: 100%;
+    max-width: 500px;
     min-width: 0;
-    padding: 16px;
     box-sizing: border-box;
-    border: var(--rule);
-    overflow-x: auto;
   }
 
+  .instagram-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .instagram-content:empty {
+    display: none;
+  }
+
+  .instagram-content :global(.instagram-media),
+  .instagram-content :global(iframe) {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  instagram-post > a {
+    font-size: 13px;
+    opacity: 0.75;
+    text-align: center;
+  }
+
+  instagram-post > a:hover {
+    opacity: 1;
+  }
+
+  .instagram-load {
+    padding: 12px 24px;
+    background: #17375c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+  }
+</style>
   .instagram-content {
     width: 100%;
   }
