@@ -74,7 +74,7 @@ const lines = m.title.split(/\s+/).reduce<string[]>((acc, word) => {
   {
     m.gallery.length > 0 && (
       <div class="wrap block">
-        <Gallery items={m.gallery} />
+        <Gallery items={m.gallery} large={true} />
       </div>
     )
   }
