@@ -842,7 +842,10 @@ sections:
 
 
       Quintero & Jichael
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/20/gallery/0/image.webp
+        creditStatus: Citizen
   - heading: MIE Directors
     body: >
       MIE DIRECTORS WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE PLANNING TO
