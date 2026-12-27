@@ -911,10 +911,7 @@ sections:
           ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/0/image.jpg
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/1/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/2/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/1/image.webp
         creditStatus: Citizen
   - heading: A Word From The Minister Of Commerce
     body: >
@@ -972,6 +969,9 @@ sections:
     gallery:
       - image: >-
           ../../assets/images/newsletters/newsletter-q4-2956/sections/25/gallery/0/image.png
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/25/gallery/1/image.webp
         creditStatus: Citizen
   - heading: MIC Directors
     body: >
@@ -1102,7 +1102,10 @@ sections:
 
 
       Dr. Daesang Zaen, Minister of MES
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/30/gallery/0/image.webp
+        creditStatus: Citizen
   - heading: Confederation Health Services
     kicker: MES Directors
     body: >
@@ -1419,7 +1422,10 @@ sections:
       content repositories, etc and ensure that they are managed in a way that
       allows for seamless and thorough handover when leadership positions
       change. Confirm the handoff for any changes in the leadership position.
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/35/gallery/0/image.webp
+        creditStatus: Citizen
   - heading: MSA Directors
     body: >
       MSA DIRECTORS WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE PLANNING TO
