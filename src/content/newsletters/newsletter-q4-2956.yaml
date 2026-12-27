@@ -733,10 +733,7 @@ sections:
     body: >
       MSS DIRECTORS ARE SEEKING TO HAVE SEVERAL ROLES FILLED. ARE YOU READY FOR
       ACTION? SIGN UP TODAY?!
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/16/gallery/0/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Confederation Law Civil Protectorate (CLCP)
     body: >
       Director (Role Open)
@@ -807,7 +804,10 @@ sections:
       - If deemed necessary and appropriate, coordinate with the Consul of War
       on the management of Operational Objectives, patrol schedules or "Fast
       Response Unit" rosters and schedules or similar.
-    gallery: []
+    gallery:
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/0/image.jpg
+        creditStatus: Citizen
   - heading: Desk Of The Minister Of Exploration
     body: >
       **Quintero**
