@@ -1489,10 +1489,7 @@ sections:
       MSA DIRECTORS WOULD LOVE TO SHARE WHAT THEY HAVE DONE, AND ARE PLANNING TO
       DO WITHIN THEIR DEPARTMENTS! HERE ARE ONLY A FEW OF THE INTERESTING GOALS
       AND OBJECTIVES THEY ARE COOKING UP:
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/38/gallery/0/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Confederation Media Network
     body: >
       Director Etow
