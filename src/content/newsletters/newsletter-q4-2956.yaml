@@ -807,13 +807,7 @@ sections:
       - If deemed necessary and appropriate, coordinate with the Consul of War
       on the management of Operational Objectives, patrol schedules or "Fast
       Response Unit" rosters and schedules or similar.
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/0/image.jpg
-        creditStatus: Citizen
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/19/gallery/1/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Desk Of The Minister Of Exploration
     body: >
       **Quintero**
