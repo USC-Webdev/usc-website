@@ -899,10 +899,10 @@ sections:
       maintain the USC version of the CIA World Factbook.
     gallery:
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/0/image.jpg
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/0/image.webp
         creditStatus: Citizen
       - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/1/image.webp
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/24/gallery/1/image.jpg
         creditStatus: Citizen
   - heading: A Word From The Minister Of Commerce
     body: >
