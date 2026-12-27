@@ -884,10 +884,7 @@ sections:
       - Oversee and ensure the generation of Surveying Missions.
       - Oversee and ensure the generation of data running missions.
       - Track participation in the mission types listed above.
-    gallery:
-      - image: >-
-          ../../assets/images/newsletters/newsletter-q4-2956/sections/23/gallery/0/image.jpg
-        creditStatus: Citizen
+    gallery: []
   - heading: Office Naval Intelligence
     body: >
       Director Jichael Mackson
