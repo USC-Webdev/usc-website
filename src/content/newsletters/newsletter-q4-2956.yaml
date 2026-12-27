@@ -291,6 +291,21 @@ sections:
         alt: Image off Levski Grand Barter
         credit: MaxwellStiles
         creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/1/image.jpg
+        alt: Cutter flying off Nyx I
+        credit: RidgeSix
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/2/image.png
+        alt: Tourist
+        credit: Hadwin
+        creditStatus: Citizen
+      - image: >-
+          ../../assets/images/newsletters/newsletter-q4-2956/sections/5/gallery/3/image.png
+        alt: Hull B flying over nyx I
+        credit: Patholo
+        creditStatus: Citizen
   - heading: Featured Real Life Events
     body: >
       *Here Are Only A Few Of The Interesting Real Life Moments Our Members
